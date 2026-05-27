@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "codegraph": {
+      "type": "stdio",
+      "command": "codegraph",
+      "args": [
+        "serve",
+        "--mcp"
+      ]
+    },
+    "semble": {
+      "type": "stdio",
+      "command": "/home/thahvinh/Desktop/Research/Trading/.venv-tools/semble/bin/semble",
+      "args": []
+    }
+  }
+}

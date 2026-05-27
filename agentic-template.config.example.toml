@@ -1,0 +1,22 @@
+# Copy to agentic-template.config.toml and customize per repo if desired.
+
+[project]
+name = "your-project"
+issue_tracker = "auto" # auto | github | gitlab | local
+
+[agents]
+surfaces = ["agents", "claude"]
+
+[verification]
+command = "scripts/verify.sh"
+require_before_done = true
+
+[code_intelligence]
+codegraph = "optional"
+semble = "optional"
+exact_search = "rg"
+
+[external_tools]
+matt_pocock_skills = "opt-in"
+karpathy_rules = "opt-in"
+ecc = "opt-in"

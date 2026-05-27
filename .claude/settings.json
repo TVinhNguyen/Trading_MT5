@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(rtk ls *)",
+      "Bash(test ! -e /home/thahvinh/Desktop/Research/agentic-repo-template && echo \"destination clear\" && mv /home/thahvinh/Desktop/Research/Trading/agentic-repo-template /home/thahvinh/Desktop/Research/agentic-repo-template && rtk ls /home/thahvinh/Desktop/Research/agentic-repo-template/)",
+      "Bash(rtk find *)"
+    ],
+    "additionalDirectories": [
+      "/home/thahvinh/Desktop/Research"
+    ]
+  },
+  "enabledPlugins": {
+    "andrej-karpathy-skills@karpathy-skills": true,
+    "ecc@ecc": true
+  },
+  "extraKnownMarketplaces": {
+    "karpathy-skills": {
+      "source": {
+        "source": "github",
+        "repo": "multica-ai/andrej-karpathy-skills"
+      }
+    },
+    "ecc": {
+      "source": {
+        "source": "git",
+        "url": "https://github.com/affaan-m/everything-claude-code.git"
+      }
+    }
+  }
+}
